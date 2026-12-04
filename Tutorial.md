@@ -28,8 +28,8 @@ After that, sign in and go back to prism
 <img width="818" height="624" alt="image" src="https://github.com/user-attachments/assets/cae1df85-c5b4-404d-b5a3-e783221e80eb" />
 <img width="830" height="750" alt="image" src="https://github.com/user-attachments/assets/ff1eab47-749a-4f2a-98d9-530a418e086a" />
 <img width="656" height="726" alt="image" src="https://github.com/user-attachments/assets/556c9bcf-5dec-4f7a-b2e6-8964a7167e2a" />
-<img width="612" height="136" alt="image" src="https://github.com/user-attachments/assets/b7e451c1-4ffd-4bbc-8ba2-e8708630807d" />
 <img width="636" height="600" alt="image" src="https://github.com/user-attachments/assets/2bd47f55-6526-473c-b327-5d6641990acb" />
+<img width="612" height="136" alt="image" src="https://github.com/user-attachments/assets/b7e451c1-4ffd-4bbc-8ba2-e8708630807d" />
 
 ### Step 5A: If you see 17.0.x in that window
 <img width="408" height="382" alt="image" src="https://github.com/user-attachments/assets/099e82e6-b32b-45c7-be43-423e58cdb66f" />
