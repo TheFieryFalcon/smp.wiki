@@ -56,4 +56,8 @@ Go to step 5A
 
 ## Step 6: Launching the pack
 <img width="781" height="757" alt="image" src="https://github.com/user-attachments/assets/10ea79cd-8abd-4929-aebc-9598af8f7c5f" />
+<img width="521" height="332" alt="image" src="https://github.com/user-attachments/assets/8c62169e-b046-448e-ae42-eabe8318d9e1" />
+<img width="959" height="711" alt="image" src="https://github.com/user-attachments/assets/58cd6273-f403-4215-bea2-d21eaf774584" />
+<img width="1467" height="513" alt="image" src="https://github.com/user-attachments/assets/2c06e320-2720-42c0-bd33-470bc4ca739e" />
+<img width="540" height="343" alt="image" src="https://github.com/user-attachments/assets/f24013d4-4a7e-4eef-b67b-18ac95d9c972" />
 
