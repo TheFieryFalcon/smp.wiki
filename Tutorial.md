@@ -48,7 +48,7 @@ Go to step 5A
 
 ### Step 5C: Arguments and Memory
 <img width="609" height="163" alt="image" src="https://github.com/user-attachments/assets/1a038085-a3ce-49b1-94d4-f207079fc6b1" />
-<img width="413" height="147" alt="image" src="https://github.com/user-attachments/assets/548b7162-a417-4b7a-8d31-81a2a9fcaed0" />
+<img width="431" height="169" alt="image" src="https://github.com/user-attachments/assets/e510fa8f-c1e5-49f5-8bea-df8f3753276a" />
 <img width="619" height="200" alt="image" src="https://github.com/user-attachments/assets/5682dd0a-6907-4a42-bd91-e18bc7e8a4d3" />
 <img width="622" height="206" alt="image" src="https://github.com/user-attachments/assets/7a032b8f-92aa-452c-9265-fa5c0e3e3adb" />
 
